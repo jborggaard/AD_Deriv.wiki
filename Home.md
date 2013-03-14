@@ -11,6 +11,6 @@ Overview
 
 Summary of the _Deriv_ functions
 * `Deriv.m` 
-* * The main Deriv class.  This file contains the Deriv class definition (every double variable has associated with it the derivative of that variable with respect to the parameter of interest).
+> The main Deriv class.  This file contains the Deriv class definition (every double variable has associated with it the derivative of that variable with respect to the parameter of interest).
 
  
