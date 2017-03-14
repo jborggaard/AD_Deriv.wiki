@@ -7,6 +7,7 @@ Overview
 1. Summary of the _Deriv_ functions
 2. Command-line examples
 3. Calling _Deriv_ inside functions
+4. [[Implementation Details]]
 
 
 Summary of the _Deriv_ functions
